@@ -1,0 +1,13 @@
+{
+  "name": "OpenClawBackup",
+  "version": "1.0.0",
+  "description": "Automated daily backup of OpenClaw configuration to GitHub with Feishu notifications",
+  "author": "OpenClaw Assistant",
+  "license": "MIT",
+  "main": null,
+  "scripts": {
+    "backup": "./backup.sh"
+  },
+  "keywords": ["backup", "github", "openclaw", "automation"],
+  "requirements": ["git", "github", "feishu"]
+}
